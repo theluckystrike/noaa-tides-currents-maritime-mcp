@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/noaa-tides-currents-maritime-mcp",
+  "title": "NOAA Tides Currents Maritime MCP",
+  "description": "Live NOAA CO-OPS tide predictions, water levels, wind, water temperature, and air pressure or visibility.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/noaa-tides-currents-maritime-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/noaa-tides-currents-maritime-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://noaa-tides-currents-maritime-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
